@@ -1,25 +1,3 @@
-# E2P-KDNet
-
-Minimal release of the main experiments for ECG-to-PCG privileged knowledge
-distillation. Paired ECG and PCG are used during training; the deployed student
-uses PCG only.
-
-This folder intentionally excludes ablation studies, missing-modality
-comparisons, plotting scripts, paper-generation utilities, trained weights, and
-datasets.
-
-## Included experiments
-
-- **PhysioNet/CinC 2016 training-a:** ten-seed ECG+PCG teacher, ECG reference,
-  PCG baseline, and the fixed logit + relational-feature (LF) student.
-- **HFrEF:** five-fold PCG baseline, ECG-only and ECG+PCG teachers, warm-up
-  student, and the fixed dual-teacher E2P-KDNet student.
-
-The PhysioNet LF configuration uses `kd_alpha=0.015` with decay to zero and
-`feature_distill_alpha=0.08`. The HFrEF final student uses dual-teacher weights
-`0.85/0.15` and logit/head/feature/anchor weights
-`0.008/0.008/0.30/0.70`.
-
 ## Repository layout
 
 ```text
